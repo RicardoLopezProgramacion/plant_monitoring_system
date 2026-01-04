@@ -2,12 +2,14 @@
 
 ### Ganador del primer lugar en la Expotec del curso de **Sistemas Inteligentes**, desarrollando una solución basada en **LLM** con recomendaciones inteligentes por chat.
 
-<div align="center" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 800px; margin: auto;">
-  <img src="docs/1.webp" alt="img1">
-  <img src="docs/2.webp" alt="img2">
-  <img src="docs/3.webp" alt="img3">
-  <img src="docs/4.webp" alt="img4">
-</div>
+<p align="center">
+  <img src="docs/1.webp" width="49.5%">
+  <img src="docs/2.webp" width="49.5%">
+  <br>
+  <img src="docs/3.webp" width="49.5%">
+  <img src="docs/4.webp" width="49.5%">
+</p>
+
 
 <p align="center">
 
