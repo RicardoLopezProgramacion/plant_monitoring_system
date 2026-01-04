@@ -1,0 +1,45 @@
+# ======================
+# Global
+# ======================
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# ======================
+# Node / Vite / React
+# ======================
+client/node_modules/
+client/dist/
+client/.vite/
+client/.env
+client/.env.*
+
+# ======================
+# Python / Flask
+# ======================
+server/__pycache__/
+server/*.pyc
+server/*.pyo
+server/.env
+server/venv/
+server/.venv/
+server/env/
+server/.pytest_cache/
+server/instance/
+
+# ======================
+# Editor / IDE
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Build / Cache
+# ======================
+*.sqlite3
